@@ -2,4 +2,4 @@
 
 Building indie games and dev tools
 
-[Studio website](https://www.avior.studio/)
+[Portfolio](https://www.avior.studio/)
