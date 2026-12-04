@@ -1,5 +1,5 @@
 ### Avior Studio
 
-Building indie games and dev tools
+Building indie games and open source tools
 
 [Portfolio](https://www.avior.studio/)
